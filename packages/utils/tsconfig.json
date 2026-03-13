@@ -1,0 +1,4 @@
+{
+  "extends": "@kedi/tsconfig/base.json",
+  "include": ["src"]
+}
