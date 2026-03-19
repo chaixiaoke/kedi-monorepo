@@ -6,11 +6,11 @@ From repo root:
 
 ```bash
 pnpm install
-pnpm --filter @kedi/docs dev
+pnpm --filter @cxke/docs dev
 ```
 
 ## Workspace dependency
 
-Docs depends on `@kedi/ui-react` via:
+Docs depends on `@cxke/ui-react` via:
 
 - `workspace:*`

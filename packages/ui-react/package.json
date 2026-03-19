@@ -1,5 +1,5 @@
 {
-  "name": "@kedi/ui-react",
+  "name": "@cxke/ui-react",
   "version": "0.0.0",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -29,7 +29,7 @@
     "clean": "rimraf dist"
   },
   "devDependencies": {
-    "@kedi/tsconfig": "workspace:*",
+    "@cxke/tsconfig": "workspace:*",
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
     "@vitejs/plugin-react": "^4.0.0",

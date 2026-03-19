@@ -1,6 +1,6 @@
 {
-  "name": "@kedi/utils",
-  "version": "0.0.0",
+  "name": "@cxke/utils",
+  "version": "0.0.1",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -12,7 +12,10 @@
       "require": "./dist/index.cjs"
     }
   },
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "sideEffects": false,
   "publishConfig": {
     "access": "public"
@@ -25,7 +28,7 @@
     "clean": "rimraf dist"
   },
   "devDependencies": {
-    "@kedi/tsconfig": "workspace:*",
+    "@cxke/tsconfig": "workspace:*",
     "rimraf": "^6.0.0",
     "tsup": "^8.0.0",
     "typescript": "^5.5.0"

@@ -1,5 +1,5 @@
 {
-  "name": "@kedi/docs",
+  "name": "@cxke/docs",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,12 +11,12 @@
     "clean": "rimraf .vitepress/dist .vitepress/cache"
   },
   "dependencies": {
-    "@kedi/ui-react": "workspace:*",
+    "@cxke/ui-react": "workspace:*",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },
   "devDependencies": {
-    "@kedi/tsconfig": "workspace:*",
+    "@cxke/tsconfig": "workspace:*",
     "rimraf": "^6.0.0",
     "typescript": "^5.5.0",
     "vitepress": "^1.0.0"

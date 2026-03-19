@@ -1,11 +1,11 @@
 # Button
 
-`@kedi/ui-react` exports a `Button` component.
+`@cxke/ui-react` exports a `Button` component.
 
 ## Example (code)
 
 ```tsx
-import { Button } from "@kedi/ui-react";
+import { Button } from "@cxke/ui-react";
 
 export function Demo() {
   return (

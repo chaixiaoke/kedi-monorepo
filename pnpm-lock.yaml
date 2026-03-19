@@ -20,7 +20,7 @@ importers:
 
   apps/docs:
     dependencies:
-      '@kedi/ui-react':
+      '@cxke/ui-react':
         specifier: workspace:*
         version: link:../../packages/ui-react
       react:
@@ -30,7 +30,7 @@ importers:
         specifier: ^18.0.0
         version: 18.3.1(react@18.3.1)
     devDependencies:
-      '@kedi/tsconfig':
+      '@cxke/tsconfig':
         specifier: workspace:*
         version: link:../../tooling/tsconfig
       rimraf:
@@ -52,7 +52,7 @@ importers:
         specifier: '>=18'
         version: 18.3.1(react@18.3.1)
     devDependencies:
-      '@kedi/tsconfig':
+      '@cxke/tsconfig':
         specifier: workspace:*
         version: link:../../tooling/tsconfig
       '@types/react':
@@ -76,7 +76,7 @@ importers:
 
   packages/utils:
     devDependencies:
-      '@kedi/tsconfig':
+      '@cxke/tsconfig':
         specifier: workspace:*
         version: link:../../tooling/tsconfig
       rimraf:

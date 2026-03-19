@@ -1,4 +1,4 @@
 {
-  "extends": "@kedi/tsconfig/base.json",
+  "extends": "@cxke/tsconfig/base.json",
   "include": [".vitepress", "**/*.ts", "**/*.tsx"]
 }

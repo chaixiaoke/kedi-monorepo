@@ -1,17 +1,17 @@
-# @kedi/ui-react
+# @cxke/ui-react
 
 React UI components (CSS Modules).
 
 ## Install
 
 ```bash
-pnpm add @kedi/ui-react
+pnpm add @cxke/ui-react
 ```
 
 ## Usage
 
 ```tsx
-import { Button } from "@kedi/ui-react";
+import { Button } from "@cxke/ui-react";
 
 export function Demo() {
   return <Button onClick={() => alert("hi")}>Hello</Button>;

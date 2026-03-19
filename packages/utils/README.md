@@ -1,17 +1,17 @@
-# @kedi/utils
+# @cxke/utils
 
 A tiny utilities package.
 
 ## Install
 
 ```bash
-pnpm add @kedi/utils
+pnpm add @cxke/utils
 ```
 
 ## Usage
 
 ```ts
-import { sum } from "@kedi/utils";
+import { sum } from "@cxke/utils";
 
 sum(1, 2);
 ```

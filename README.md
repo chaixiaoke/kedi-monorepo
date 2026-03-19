@@ -4,8 +4,8 @@ pnpm + Turborepo + TypeScript monorepo template.
 
 ## Packages / Apps
 
-- `packages/utils` -> `@kedi/utils` (publishable)
-- `packages/ui-react` -> `@kedi/ui-react` (publishable React component library, CSS Modules)
+- `packages/utils` -> `@cxke/utils` (publishable)
+- `packages/ui-react` -> `@cxke/ui-react` (publishable React component library, CSS Modules)
 - `apps/docs` -> VitePress docs site (private, not published)
 
 ## Requirements
@@ -24,7 +24,7 @@ pnpm install
 Run docs dev server:
 
 ```bash
-pnpm --filter @kedi/docs dev
+pnpm --filter @cxke/docs dev
 ```
 
 Run everything (parallel):
@@ -68,4 +68,4 @@ pnpm release
 ## Notes
 
 - Publish is configured for public scoped packages via `publishConfig.access=public`.
-- React is a peerDependency for `@kedi/ui-react`.
+- React is a peerDependency for `@cxke/ui-react`.
